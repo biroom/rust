@@ -1,0 +1,68 @@
+{
+  "name": "@foundation/rush-sdk",
+  "version": "2.1.0",
+  "description": "企业级 Rush 请求 SDK - 地基级别封装",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./core": {
+      "import": "./dist/core.mjs",
+      "require": "./dist/core.js",
+      "types": "./dist/core.d.ts"
+    },
+    "./security": {
+      "import": "./dist/security.mjs",
+      "require": "./dist/security.js",
+      "types": "./dist/security.d.ts"
+    },
+    "./cache": {
+      "import": "./dist/cache.mjs",
+      "require": "./dist/cache.js",
+      "types": "./dist/cache.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts src/core/*.ts src/security/*.ts src/cache/*.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts src/core/*.ts src/security/*.ts src/cache/*.ts --format cjs,esm --dts --watch",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "rush",
+    "sdk",
+    "request",
+    "permission",
+    "security",
+    "cache"
+  ],
+  "author": "Foundation Team",
+  "license": "MIT",
+  "peerDependencies": {
+    "axios": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "tsup": "^8.0.1",
+    "vitest": "^1.0.4",
+    "eslint": "^8.55.0",
+    "axios": "^1.6.2"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "axios-retry": "^4.0.0"
+  }
+}

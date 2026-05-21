@@ -1,0 +1,37 @@
+# ========== 自动处理行尾符 ==========
+* text=auto
+
+# ========== Python文件 ==========
+*.py text eol=lf
+*.pyx text eol=lf
+*.pxd text eol=lf
+
+# ========== 配置文件 ==========
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+
+# ========== 脚本文件 ==========
+*.sh text eol=lf
+
+# ========== 大文件处理（Git LFS） ==========
+# 模型权重（如使用Git LFS）
+# *.pt filter=lfs diff=lfs merge=lfs -text
+# *.pth filter=lfs diff=lfs merge=lfs -text
+# *.ckpt filter=lfs diff=lfs merge=lfs -text
+# *.safetensors filter=lfs diff=lfs merge=lfs -text
+
+# 数据集（如需要版本控制）
+# *.jsonl filter=lfs diff=lfs merge=lfs -text
+# data/*.json filter=lfs diff=lfs merge=lfs -text
+
+# ========== 二进制文件（明确标记） ==========
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary

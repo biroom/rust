@@ -1,0 +1,92 @@
+# ========== 备份 + 说明文件 ==========
+backup/
+backups/
+*.doc
+*.docx
+*.pages
+*.numbers
+*.xml
+*.xlsx
+*.xls
+*.pptx
+*.ppt
+
+# ========== Python ==========
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ========== Jupyter ==========
+.ipynb_checkpoints
+*.ipynb
+
+# ========== IDE ==========
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
+
+# ========== 环境 ==========
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ========== 模型输出 / 结果 ==========
+# output/
+# results/
+
+# ========== 模型权重 ==========
+*.pt            # PyTorch 模型权重文件
+*.pth           # PyTorch 模型权重文件
+*.ckpt          # 训练 checkpoint 断点
+*.safetensors   # 安全格式模型权重
+# checkpoints/    # 模型保存目录
+# memory/         # 模型保存目录
+!memory/.gitkeep # 保留空目录标记（不忽略这个文件）
+!checkpoints/.gitkeep # 保留空目录标记（不忽略这个文件）
+
+# ========== 训练数据 ==========
+*.jsonl         # 训练数据文件
+*.json          # 词表/字典文件
+*.jsonl.bak     # jsonl 备份文件
+
+# ========== 训练日志 ==========
+wandb/          # wandb 训练可视化日志
+mlruns/         # MLflow 训练记录
+tensorboard/    # TensorBoard 训练日志
+log/            # 日志文件夹
+logs/           # 日志文件夹（复数）
+*.log           # 日志文件
+
+# ========== 测试 ==========
+htmlcov/        # 测试覆盖率报告
+.coverage         # 测试覆盖率文件
+.tox/             # tox 测试环境
+.pytest_cache/    # pytest 测试缓存
